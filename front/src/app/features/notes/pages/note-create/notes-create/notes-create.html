@@ -1,0 +1,19 @@
+<div *ngIf="loaded" class="notes-create-window">
+    <div class="note-container">
+        <div class="note-box z-depth-2">
+            <div class="input-field">
+                <input id="note-title" type="text" [(ngModel)]="note.title" maxlength="100">
+                <label for="note-title" [class.active]="isEditMode" style="color: black;">Titre</label>
+            </div>
+            <div class="input-field">
+                <textarea id="note-description" class="materialize-textarea large-textarea" [(ngModel)]="note.description" maxlength="2000"></textarea>
+                <label for="note-description" [class.active]="isEditMode" style="color: black;">Description (2000 caractères max)</label>
+            </div>
+        </div>
+    </div>   
+    <div class="bottom-buttons">
+        <a (click)="cancel()" class="waves-effect waves-light red btn-small" type="submit" name="action">Annuler</a>
+        <a *ngIf="mode === 'create'" (click)="canSave() && save()" class="waves-effect waves-light red btn-small" [class.disabled]="!canSave()">Enregistrer</a>
+        <a *ngIf="mode === 'edit'" (click)="update()" class="waves-effect waves-light red btn-small" [class.disabled]="!hasChanges()">Modifier</a>
+    </div>    
+</div>

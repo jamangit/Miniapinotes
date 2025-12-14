@@ -1,0 +1,28 @@
+.note-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.note-box {
+  width: 90%;
+  max-width: 600px;
+  padding: 25px;
+  border-radius: 10px;
+  background-color: #fff;
+}
+
+.large-textarea {
+  min-height: 200px;  
+  padding-top: 10px;  
+}
+
+.bottom-buttons {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  gap: 20px;
+}
+
+

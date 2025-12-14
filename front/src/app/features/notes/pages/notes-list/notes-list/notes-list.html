@@ -1,0 +1,22 @@
+<div class="notes-list-window">
+  <table class="notes-table">
+    <thead>
+      <tr>
+        <th class="col-title">Titre</th>
+        <th class="col-desc">Description</th>
+        <th class="col-date">Date de création</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let note of notes" (click)="goToDetails(note)">
+        <td >
+            <span class="truncate" [title]="note.title">{{ note.title }}</span>
+        </td>
+        <td>
+            <span class="truncate" [title]="note.description">{{ note.description }}</span>
+        </td>
+        <td class="date-cell">{{ note.createdAt| date:'yyyy-MM-dd' }}</td>
+      </tr>
+    </tbody>
+  </table>
+</div>

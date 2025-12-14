@@ -1,0 +1,44 @@
+.sidenav-overlay {
+  z-index: 1100; 
+}
+
+.sidenav {
+  z-index: 1200; 
+}
+
+.sidenav-trigger {
+  padding: 10px;
+  display: inline-block;
+}
+
+.sidenav-left {
+  margin-left: 10px;
+}
+
+.notes-table {
+  margin-top: 30px;
+}
+
+.notes-tbody {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.notes-tbody tr a{
+  font-size: 15px;
+  font-weight: bold;
+  color: red;
+  cursor: pointer;
+}
+
+.home-link {
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.home-link h5 {
+  color: black;
+  font-weight: bold;
+  font-style: italic;
+}

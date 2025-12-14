@@ -1,0 +1,32 @@
+<div class="notes-details-windows" *ngIf="note">
+    <div class="buttons-container">
+        <ng-container *ngIf="mode === 'done'">
+            <div class="edit-button">
+                <a (click)="editNote()"><i class="material-icons" style="color: red;">edit</i></a>  
+            </div>
+            <div class="download-button">
+                <a (click)="downloadNote()"><i class="material-icons" style="color: red;">download</i></a>  
+            </div>
+            <div class="delete-button">
+                <a (click)="markTrash()" ><i class="material-icons" style="color: red;">delete</i></a>  
+            </div>
+        </ng-container>
+        <ng-container *ngIf="mode === 'trash'">
+            <div class="restore-button">
+                <a (click)="markDone()"><i class="material-icons" style="color: red;">restore</i></a>  
+            </div>
+            <div>
+                <a (click)="deletePermanently()"><i class="material-icons" style="color: red;">delete_forever</i></a>
+            </div>
+        </ng-container>
+    </div>
+    <div class="notes-preview">
+        <div class="notes-preview-card">
+            <div class="preview-title">{{ note.title }}</div>
+            <div class="preview-description">{{ note.description }}</div>
+            <div class="close-button">
+                <a (click)="goBack()" class="waves-effect waves-light red btn-small" type="submit" name="action">Retour</a>
+            </div>
+        </div>
+    </div> 
+</div>

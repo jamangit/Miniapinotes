@@ -1,0 +1,25 @@
+/* You can add global styles to this file, and also import other style files */
+@import "materialize-css/dist/css/materialize.min.css";
+
+html, body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Merriweather', serif;
+    text-decoration: none;
+    list-style: none;
+    background-color: #ddd;
+}
+
+html::-webkit-scrollbar-track{
+    background: transparent;
+}
+  
+html::-webkit-scrollbar-thumb{
+    background: red;
+    border-radius: 10px;
+}
+
+html::-webkit-scrollbar{
+    width: 5px;
+}

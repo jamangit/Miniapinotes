@@ -1,0 +1,12 @@
+<a href="#" data-target="slide-out" class="sidenav-trigger"><i class="material-icons" style="color: red;">menu</i></a>
+<ul id="slide-out" class="sidenav">
+    <div class="sidenav-left">
+        <a class="home-link" routerLink="/home" routerLinkActive="active"><h5>Accueil</h5></a>
+         <table class="notes-table">
+            <tbody class="notes-tbody">
+                <tr><a (click)="goToDone()">Boite de réception</a></tr>
+                <tr><a (click)="goToTrash()">Corbeille</a></tr>
+            </tbody>
+         </table>
+    </div>
+</ul> 

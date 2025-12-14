@@ -1,0 +1,14 @@
+{
+  "appId": "com.mynotes.app",
+  "productName": "MiniNotes",
+  "directories": {
+    "output": "dist_electron"
+  },
+  "files": [
+    "dist/**/*",
+    "main.js"
+  ],
+  "win": {
+    "target": "nsis"
+  }
+}
